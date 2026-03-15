@@ -1,8 +1,8 @@
 # My ignore files
-.Junk
-.Junk/
+#.Junk
+#.Junk/
 
-models
+# models
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
