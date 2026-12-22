@@ -1,6 +1,6 @@
 # 🎯 ATYard - AI-Powered Automated Terminal Yard Management
 
-**Version:** 1.0 (Phase 1 Complete)  
+ 
 **Status:** ✅ Infrastructure Ready  
 **License:** MIT
 
@@ -31,6 +31,22 @@ ATYard is an **event-driven, AI-powered yard management system** for container t
 - ✅ Predictive planning capabilities
 - ✅ Continuous learning from operations
 - ✅ Minimized travel time and operational costs
+
+---
+
+## 📸 Screenshots
+
+### Docker Compose services running
+![Docker Compose services running](docs/screenshots/docker_services.png)
+
+### Kafka UI with topics
+![Kafka UI showing topics](docs/screenshots/kafka_ui_topics.png)
+
+### Event Ingestion Swagger UI
+![Event Ingestion Swagger UI](docs/screenshots/event_ingestion_swagger.png)
+
+### Decision Engine Swagger UI
+![Decision Engine Swagger UI](docs/screenshots/decision_engine_swagger.png)
 
 ---
 
@@ -201,6 +217,9 @@ atyard/
 │   ├── start_all.sh
 │   ├── stop_all.sh
 │   └── create_topics.sh
+│
+├── docs/
+│   └── screenshots/           # Images used in this README
 │
 └── requirements.txt           # Python dependencies
 ```
@@ -400,8 +419,11 @@ This project is licensed under the MIT License - see LICENSE file for details.
 
 ## 📬 Contact
 
-- **Project Lead:** [Your Name]
-- **Email:** [your.email@example.com]
+**Harshit Chaudhry**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Harshit--Chaudhry-181717?logo=github)](https://github.com/Harshit-Chaudhry)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+
 - **Repository:** [https://github.com/your-org/atyard](https://github.com/your-org/atyard)
 
 ---
