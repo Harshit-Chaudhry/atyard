@@ -422,9 +422,9 @@ This project is licensed under the MIT License - see LICENSE file for details.
 **Harshit Chaudhry**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Harshit--Chaudhry-181717?logo=github)](https://github.com/Harshit-Chaudhry)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/defquant-chaudhary/)
 
-- **Repository:** [https://github.com/your-org/atyard](https://github.com/your-org/atyard)
+- **Repository:** [https://github.com/your-org/atyard](https://github.com/Harshit-Chaudhry/atyard)
 
 ---
 
